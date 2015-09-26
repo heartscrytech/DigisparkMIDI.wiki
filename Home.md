@@ -1,4 +1,4 @@
 Welcome to the DigisparkMIDI wiki!
 
-[[Sketch size consideration]]
-[[TODO]]
++ [[Sketch size consideration]]
++ [[TODO]]
