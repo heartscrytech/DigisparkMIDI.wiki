@@ -2,7 +2,7 @@ There's obviously some stuff missing from this v-usb driver... One lots of testi
 
 What I see as needed so far:
 
-+ MIDI in... it should be able to handle midi incoming messages.
++ MIDI in... it should be able to handle incoming midi messages.
 > This should be relatively easy.
 
 + Proper sending of byte packets. (Realtime?)
